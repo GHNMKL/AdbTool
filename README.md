@@ -1,4 +1,4 @@
-﻿# ADB 设备管理工具 1.1（AdbTool）
+﻿# ADB 设备管理工具 1.2（AdbTool）
 
 按 `AdbScan 2.2.0`（JWX，2024）的功能自行实现的一个同类小工具。纯 C# WinForms，单 exe，绿色免安装。
 
@@ -6,9 +6,9 @@
 
 ## 运行
 
-1. 解压 `AdbTool_v1.1_多模式投屏版.zip` 到任意目录（建议纯英文路径，如 `D:\AdbTool`）。
+1. 解压 `AdbTool_v1.2_多模式投屏版.zip` 到任意目录（建议纯英文路径，如 `D:\AdbTool`）。
 2. 双击 `AdbTool.exe`。
-3. `tools\x64\` 里已带 ADB 37.0.3 和 scrcpy 2.1.1；`tools\x32\` 包含 ADB 37.0.3 和 scrcpy 2.4。
+3. `tools\x64\` 里已带 ADB 37.0.3 和 scrcpy 5.2；`tools\x32\` 包含 ADB 37.0.3 和 scrcpy 5.2。
 
 > 不用安装 .NET：Win10/Win11 自带 .NET Framework 4.x。
 > 若放在中文路径下 adb 出现奇怪的路径错误，请换到英文路径。

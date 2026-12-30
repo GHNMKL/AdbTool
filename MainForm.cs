@@ -49,7 +49,7 @@ namespace AdbTool
 
         public MainForm()
         {
-            Text = "ADB 设备管理工具 1.1";
+            Text = "ADB 设备管理工具 1.2";
             StartPosition = FormStartPosition.CenterScreen;
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(1012, 696);
@@ -248,7 +248,7 @@ namespace AdbTool
             }
             lblLocalIp.Text = "本机 IP：" + (localIps.Length == 0 ? "未检测到" : shownIp);
             if (!string.IsNullOrEmpty(prefix)) txtIp.Text = prefix;
-            Log("ADB 设备管理工具 1.1 已启动" + (Tools.Is64 ? "（64 位）" : "（32 位）"));
+            Log("ADB 设备管理工具 1.2 已启动 · scrcpy 5.2 · ADB 37.0.3" + (Tools.Is64 ? "（64 位）" : "（32 位）"));
             if (!ready) { Log(readyMsg); MessageBox.Show(this, readyMsg, "提示"); return; }
             await RefreshDevicesAsync();
         }
